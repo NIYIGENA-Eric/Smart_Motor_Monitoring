@@ -1,0 +1,12 @@
+
+streamlit
+pandas
+numpy
+mysql-connector-python
+pyserial
+scikit-learn
+joblib
+altair
+matplotlib
+jupyter
+ipykernel
